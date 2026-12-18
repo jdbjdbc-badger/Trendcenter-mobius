@@ -15,4 +15,6 @@ Ask Badger is developed and stewarded by **TrendCenter.org**. Its internal deter
 
 **Ask better questions. Watch how far it will take you.**
 
+[Complete system overview (internal logic excluded)](SYSTEM_OVERVIEW.md)
+
 [TrendCenter.org](https://trendcenter.org)
