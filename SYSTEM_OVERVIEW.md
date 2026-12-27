@@ -27,13 +27,11 @@ The system can be used in a person's own capacity. A homeowner, contractor, insu
 ## 4. System components
 
 - **Question interface:** a single place to submit a question, speech, and supporting files.
-- **Owner interface:** oversight of system operation and work status.
-- **Local runtime:** the installed Ask Badger environment and language interface.
+- **Owner controls:** authorized oversight of work and results.
 - **Knowledge catalog:** verticals, occupation profiles, source material, and related records.
 - **Matter records:** the question, authorized materials, evidence, determinations, and outcomes.
 - **Verification record:** evidence of what was calculated, installed, run, delivered, or achieved.
-- **Update system:** versioned, signed delivery and verification of local changes.
-- **Campaign and participation tools:** outreach planning, sender history, responses, and enrollment.
+- **Maintenance and participation:** authorized maintenance and opportunities to participate.
 - **Publications:** selected explanations, applications, proofs, and measured results released by TrendCenter.org.
 
 A component's presence in the design does not by itself assert that every deployment is live. Actual installation and results are reported separately.
@@ -91,13 +89,13 @@ Questions and answers are free. Solutions and verified value can be subject to a
 
 ## 13. Outreach and participation
 
-The public invitation is to **use** Ask Badger: ask better questions, benefit from answers, and develop opportunities that create value. Outreach can use the website, GitHub, social channels, and authorized direct contact. Campaign records include recipients, sender capacity, suppression history, content, delivery, responses, and enrollment. Preparation, sending, response, enrollment, and paid participation are distinct states.
+The public invitation is to **use** Ask Badger: ask better questions, benefit from answers, and develop opportunities that create value. Outreach can use the website, GitHub, social channels, and authorized direct contact. Participation and outreach are managed through authorized channels.
 
 **Ask better questions. Watch how far it will take you.**
 
 ## 14. Governance and continuity
 
-TrendCenter.org retains stewardship and owner control. Access to a matter follows its owner and authorization. Private information and internal determination logic remain protected. Updates preserve the governing records, installed state, and verification evidence. Multiple copies and forms of knowledge support continuity rather than concentrating everything in one place.
+TrendCenter.org retains stewardship and owner control. Access to a matter follows its owner and authorization. Private information and internal determination logic remain protected. Continuity and integrity remain subject to authorized oversight.
 
 ## 15. What a completed matter delivers
 
