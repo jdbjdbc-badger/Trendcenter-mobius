@@ -358,3 +358,14 @@ Explore available public demonstrations at [TrendCenter.org](https://trendcenter
 ## Family History & Records
 
 - **Source-Cited Family Relationship Resolver** — Genealogy
+
+## Later owner-identified concepts — reconciliation in progress
+
+These concepts have been identified by the founder after the initial catalog. They are listed separately while their relationship to the existing named entries is checked; no additional total is asserted yet.
+
+- **Ground-to-ground aviation coordination** — aircraft autopilot and air traffic controller applications.
+- **Ground-to-ground railway coordination** — train operation and rail traffic control applications.
+- **Ground-to-ground road vehicle coordination** — vehicle operation and road traffic management applications.
+- **Ground-to-ground robotic coordination** — robot operation and coordinated control applications.
+
+These are inventor-identified concepts, not statements of certified or deployed safety-critical control capabilities.
