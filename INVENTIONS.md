@@ -367,5 +367,7 @@ These concepts have been identified by the founder after the initial catalog. Th
 - **Ground-to-ground railway coordination** — train operation and rail traffic control applications.
 - **Ground-to-ground road vehicle coordination** — vehicle operation and road traffic management applications.
 - **Ground-to-ground robotic coordination** — robot operation and coordinated control applications.
+- **Utility equipment integration modules** — authorized equipment and metering integration.
+- **Data center hookup modules** — equipment monitoring and integration across servers, power delivery, cooling and facility infrastructure.
 
 These are inventor-identified concepts, not statements of certified or deployed safety-critical control capabilities.
