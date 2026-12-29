@@ -2,7 +2,7 @@
 
 This is not AI.
 
-TrendCenter.org's public catalog contains **260 named invention and solution concepts** across multiple fields. Entries below are grouped by application area; an individual catalog entry does not assert patent status, commercial release, regulatory approval, autonomous operation, or independently verified performance. Some titles use public-facing wording to protect confidential operation. Internal designs, code, test methods and proprietary details are excluded.
+This public register lists **260 named invention and solution concepts** from the established website catalog. It is a documented subset, not a claim about the total number of inventions created. Later additions are being reconciled before inclusion. Entries below are grouped by application area; an individual catalog entry does not assert patent status, commercial release, regulatory approval, autonomous operation, or independently verified performance. Some titles use public-facing wording to protect confidential operation. Internal designs, code, test methods and proprietary details are excluded.
 
 Explore available public demonstrations at [TrendCenter.org](https://trendcenter.org/tests).
 
