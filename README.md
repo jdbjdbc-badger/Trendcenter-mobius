@@ -15,7 +15,7 @@ Ask Badger is developed and stewarded by **TrendCenter.org**. Its internal deter
 
 **Ask better questions. Watch how far it will take you.**
 
-[Explore the 260 named invention concepts](INVENTIONS.md)
+[Explore the documented invention catalog (260 listed so far)](INVENTIONS.md)
 
 [Complete system overview (internal logic excluded)](SYSTEM_OVERVIEW.md)
 
